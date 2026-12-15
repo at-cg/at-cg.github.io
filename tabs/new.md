@@ -27,6 +27,8 @@ type: news
 
 >Nov
 >> - [New preprint](https://doi.org/10.64898/2026.11.15.766871) by Anandita on pangenome-based genome inference
+
+-Oct
 >> - [Updated preprint](https://doi.org/10.1101/2025.11.21.689636) and [code release](https://github.com/at-cg/billi/) for Billi, our pangenome graph bubble detector
 
 >Sept
