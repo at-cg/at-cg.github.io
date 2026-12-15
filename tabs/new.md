@@ -21,6 +21,14 @@ type: news
 
 ## **2026**
 
+>Dec
+>> - Dr. Ghanshyam Chandra has been selected for the Sir Vithal N. Chandavarkar Memorial Medal for his PhD thesis. The medal will be awarded at the IISc Convocation 2027
+>> - Chirag delivers a keynote talk at [Genome Informatics](https://coursesandconferences.wellcomeconnectingscience.org/event/genome-informatics-20261202/). Slides [here](https://drive.google.com/file/d/1KC04V14iG-YN3Z64xfKjYVkGiX68YkSU/view?usp=share_link)
+
+>Nov
+>> - [New preprint](https://doi.org/10.64898/2026.11.15.766871) by Anandita on pangenome-based genome inference
+>> - [Updated preprint](https://doi.org/10.1101/2025.11.21.689636) and [code release](https://github.com/at-cg/billi/) for Billi, our pangenome graph bubble detector
+
 >Sept
 >> - Jahar [recognized with an Honorable Mention](https://drive.google.com/file/d/1M4VsfxDruOA7Wqt9tKvUYvjDTg21CqR9/view?usp=sharing) for his [Uplink](https://ikdd.acm.org/uplink.php) end-of-internship presentation 
 >> - Anandita and Sudhanva present posters at [GIC 2026](https://genomicsindia.co.in)
