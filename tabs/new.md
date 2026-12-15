@@ -43,7 +43,6 @@ type: news
 >June
 >> - Parvesh's [method for long-read error correction](https://doi.org/10.1186/s13015-026-00302-3) is published in _Algorithms for Molecular Biology_
 >> - Samarth, Anandita, Sudhanva, and Shreeharsha present research posters at [BDBio](https://www.bdbio.in)
->> - Chirag is invited speaker at [Genome Informatics, UK](https://coursesandconferences.wellcomeconnectingscience.org/event/genome-informatics-20261202/) (December 2-4, 2026)
 
 >Mar
 >> - Daanish presents his work on nanopore adaptive sampling method at the PMRF Annual Symposium, IIT Guwahati
