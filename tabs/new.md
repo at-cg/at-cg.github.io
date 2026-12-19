@@ -22,8 +22,8 @@ type: news
 ## **2026**
 
 >Dec
->> - Ghanshyam will receive [Sir Vithal N. Chandavarkar Memorial Medal](https://cds.iisc.ac.in/medals/) at the IISc Convocation for this [PhD dissertation](https://cds.iisc.ac.in/faculty/chirag/theses/Ghanshyam_PhD_Thesis_2025.pdf)
->> - Chirag delivers a keynote talk at [Genome Informatics](https://coursesandconferences.wellcomeconnectingscience.org/event/genome-informatics-20261202/). Slides [here](https://drive.google.com/file/d/1KC04V14iG-YN3Z64xfKjYVkGiX68YkSU/view?usp=share_link)
+>> - Ghanshyam will receive the [Sir Vithal N. Chandavarkar Memorial Medal](https://cds.iisc.ac.in/medals/) at the IISc Convocation in 2027 for his [doctoral dissertation](https://cds.iisc.ac.in/faculty/chirag/theses/Ghanshyam_PhD_Thesis_2025.pdf). Congratulations!
+>> - Chirag delivers a keynote talk at [Genome Informatics 2026](https://coursesandconferences.wellcomeconnectingscience.org/event/genome-informatics-20261202/). Slides [here](https://drive.google.com/file/d/1KC04V14iG-YN3Z64xfKjYVkGiX68YkSU/view?usp=share_link)
 
 >Nov
 >> - [New preprint](https://doi.org/10.64898/2026.11.15.766871) by Anandita on pangenome-based genome inference

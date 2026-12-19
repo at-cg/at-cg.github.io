@@ -157,6 +157,21 @@ type: teams
                         <div class="card shadow-sm border-0">
                             <div class="card-body">
                                 <div class="user-picture">
+                                    <img src="./../assets/img/Shiva.jpeg" class="shadow-sm rounded-circle" height="130" width="130" />
+                                </div>
+                                <div class="user-content">
+                                    <h5 class="text-capitalize user-name"><a target="_blank" href="https://www.linkedin.com/in/shiva-aravindha-samy-a-118040230">Shiva Aravindha Samy A</a></h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- END CARD -->
+
+                    <!-- BEGIN CARD -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="card shadow-sm border-0">
+                            <div class="card-body">
+                                <div class="user-picture">
                                 <!-- Add Url to the photo here, photo will be saved under /tabs/assets/img, 
                                 url code will be like: ./../assets/img/xyz.jpg -->
                                     <img src="./../assets/img/SoumiSharma.jpg" class="shadow-sm rounded-circle" height="130" width="130" />
@@ -215,22 +230,6 @@ type: teams
                     </div>
                     <!-- END CARD -->
 
-                    <!-- BEGIN CARD -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="card shadow-sm border-0">
-                            <div class="card-body">
-                                <div class="user-picture">
-                                <!-- Add Url to the photo here, photo will be saved under /tabs/assets/img, 
-                                url code will be like: ./../assets/img/xyz.jpg -->
-                                    <img src="./../assets/img/ArunK.jpeg" class="shadow-sm rounded-circle" height="130" width="130" />
-                                </div>
-                                <div class="user-content">
-                                    <h5 class="text-capitalize user-name"><a target="_blank" href="https://www.linkedin.com/in/a-arun-kumar-a54962245">Arun Kumar</a></h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- END CARD -->
                     
 
                     <!-- BEGIN CARD -->
@@ -250,10 +249,6 @@ type: teams
                     </div>
                     <!-- END CARD -->
                     
-                </div>
-                    
-                <div class="row">
-                
                 <!-- BEGIN CARD -->
                     <div class="col-lg-4 col-md-6">
                         <div class="card shadow-sm border-0">
@@ -270,25 +265,23 @@ type: teams
                         </div>
                     </div>
                 <!-- END CARD -->
-
-                
-                <!-- BEGIN CARD -->
+                </div>
+                    
+                <div class="row">
+                    <!-- BEGIN CARD -->
                     <div class="col-lg-4 col-md-6">
                         <div class="card shadow-sm border-0">
                             <div class="card-body">
                                 <div class="user-picture">
-                                <!-- Add Url to the photo here, photo will be saved under /tabs/assets/img, 
-                                url code will be like: ./../assets/img/xyz.jpg -->
-                                    <img src="./../assets/img/SamarthB.jpg" class="shadow-sm rounded-circle" height="130" width="130" />
+                                    <img src="./../assets/img/Vidya.jpg" class="shadow-sm rounded-circle" height="130" width="130" />
                                 </div>
                                 <div class="user-content">
-                                    <h5 class="text-capitalize user-name"><a target="_blank" href="https://www.linkedin.com/in/samarth-bh/">Samarth Bhandary</a></h5>
+                                    <h5 class="text-capitalize user-name"><a target="_blank" href="https://www.linkedin.com/in/vidya-pradeep-649687313/">Vidya Pradeep</a></h5>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <!-- END CARD -->
-
                 </div>
                 <!-- ------------------- -->
 
@@ -305,6 +298,8 @@ type: teams
                 <H2>Group Alumni</H2>
                 <!-- cards -->
                 <ul style="list-style-type:none;">
+                <li><h5 class="text-capitalize user-name"><a target="_blank" href="https://www.linkedin.com/in/samarth-bh/">Samarth Bhandary</a> (Project Intern, 2024-26)</h5></li>
+                <li><h5 class="text-capitalize user-name"><a target="_blank" href="https://www.linkedin.com/in/a-arun-kumar-a54962245">Arun Kumar</a> (Project Intern, 2025-26)</h5></li>
                 <li><h5 class="text-capitalize user-name"><a target="_blank" href="https://in.linkedin.com/in/jahar-kumar-paul-432730221">Jahar Kumar Paul</a> (Summer Intern, 2026)</h5></li>
                 <li><h5 class="text-capitalize user-name"><a target="_blank" href="https://in.linkedin.com/in/shreeharsha-g-bhat-77560223a">Shreeharsha G Bhat</a> (Project Intern, 2024-26)</h5></li>
                 <li><h5 class="text-capitalize user-name"><a target="_blank" href="https://in.linkedin.com/in/suhas-reddy-puli-a592191ab">Suhas Puli Reddy</a> (MTech, 2025-26)</h5></li>  
